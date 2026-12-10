@@ -1,0 +1,2 @@
+rows_read,rows_dropped,rows_missing_cost,distinct_products,products_with_one_month,date_min,date_max,selected_products
+400,0,0,275,200,2013-06-21,2017-11-01,EVGA 11G-P4-6696-KR | Corsair Dominator Platinum | Samsung MZ-V6P2T0BW | AMD 100-506061

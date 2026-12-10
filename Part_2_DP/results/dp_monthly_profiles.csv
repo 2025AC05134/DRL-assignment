@@ -1,0 +1,49 @@
+month,observed_demand,observed_cost,n_records,demand,unit_cost,demand_filled,cost_filled,product
+1,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+2,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+3,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+4,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+5,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+6,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+7,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+8,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+9,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+10,46.0,594.46,1,46.0,594.46,False,False,EVGA 11G-P4-6696-KR
+11,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+12,,,0,0.0,594.46,True,True,EVGA 11G-P4-6696-KR
+1,42.0,537.63,1,42.0,537.63,False,False,Corsair Dominator Platinum
+2,435.0,871.5780000000001,5,435.0,871.5780000000001,False,False,Corsair Dominator Platinum
+3,,,0,0.0,703.8196,True,True,Corsair Dominator Platinum
+4,,,0,0.0,703.8196,True,True,Corsair Dominator Platinum
+5,,,0,0.0,703.8196,True,True,Corsair Dominator Platinum
+6,132.0,830.9300000000001,2,132.0,830.9300000000001,False,False,Corsair Dominator Platinum
+7,,,0,0.0,703.8196,True,True,Corsair Dominator Platinum
+8,,,0,0.0,703.8196,True,True,Corsair Dominator Platinum
+9,,,0,0.0,703.8196,True,True,Corsair Dominator Platinum
+10,70.0,578.46,1,70.0,578.46,False,False,Corsair Dominator Platinum
+11,78.0,700.5,1,78.0,700.5,False,False,Corsair Dominator Platinum
+12,,,0,0.0,703.8196,True,True,Corsair Dominator Platinum
+1,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+2,82.0,7123.66,1,82.0,7123.66,False,False,Samsung MZ-V6P2T0BW
+3,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+4,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+5,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+6,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+7,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+8,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+9,137.0,7123.66,1,137.0,7123.66,False,False,Samsung MZ-V6P2T0BW
+10,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+11,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+12,,,0,0.0,7123.66,True,True,Samsung MZ-V6P2T0BW
+1,104.0,706.99,1,104.0,706.99,False,False,AMD 100-506061
+2,,,0,0.0,706.99,True,True,AMD 100-506061
+3,,,0,0.0,706.99,True,True,AMD 100-506061
+4,,,0,0.0,706.99,True,True,AMD 100-506061
+5,,,0,0.0,706.99,True,True,AMD 100-506061
+6,,,0,0.0,706.99,True,True,AMD 100-506061
+7,,,0,0.0,706.99,True,True,AMD 100-506061
+8,,,0,0.0,706.99,True,True,AMD 100-506061
+9,,,0,0.0,706.99,True,True,AMD 100-506061
+10,,,0,0.0,706.99,True,True,AMD 100-506061
+11,37.0,706.99,1,37.0,706.99,False,False,AMD 100-506061
+12,,,0,0.0,706.99,True,True,AMD 100-506061

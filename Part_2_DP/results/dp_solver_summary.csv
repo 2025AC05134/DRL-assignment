@@ -1,0 +1,9 @@
+product,algorithm,bellman_sweeps,improvement_iterations,evaluation_sweeps_per_iteration,final_max_change,runtime_s,"V(1,a0)"
+EVGA 11G-P4-6696-KR,Value Iteration,13,,,0.0,0.0029663750319741666,-36915.966
+EVGA 11G-P4-6696-KR,Policy Iteration,34,3.0,"[13, 11, 10]",0.0,0.004876582999713719,-36915.966
+Corsair Dominator Platinum,Value Iteration,13,,,0.0,0.0055147919920273125,-921363.807008
+Corsair Dominator Platinum,Policy Iteration,54,7.0,"[13, 12, 11, 6, 5, 4, 3]",0.0,0.012959584011696279,-921363.807008
+Samsung MZ-V6P2T0BW,Value Iteration,13,,,0.0,0.003091084014158696,-2432729.8899999997
+Samsung MZ-V6P2T0BW,Policy Iteration,32,3.0,"[13, 10, 9]",0.0,0.0050742499879561365,-2432729.8899999997
+AMD 100-506061,Value Iteration,13,,,0.0,0.003127874981146306,-163654.0452
+AMD 100-506061,Policy Iteration,32,4.0,"[13, 6, 11, 2]",0.0,0.005302665987983346,-163654.0452

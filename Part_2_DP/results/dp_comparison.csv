@@ -1,0 +1,25 @@
+Metric,Value Iteration,Policy Iteration,product
+Bellman update sweeps,13.0,34 evaluation sweeps + 3 improvement steps,EVGA 11G-P4-6696-KR
+Execution time (s),0.003,0.0049,EVGA 11G-P4-6696-KR
+"Optimal initial-state value V(1, a0)",-36915.966,-36915.966,EVGA 11G-P4-6696-KR
+Mean total cost,36712.66068000001,36712.66068000001,EVGA 11G-P4-6696-KR
+Mean unmet demand (units),11.829,11.829,EVGA 11G-P4-6696-KR
+Demand fulfilment (%),73.61306297262932,73.61306297262932,EVGA 11G-P4-6696-KR
+Bellman update sweeps,13.0,54 evaluation sweeps + 7 improvement steps,Corsair Dominator Platinum
+Execution time (s),0.0055,0.013,Corsair Dominator Platinum
+"Optimal initial-state value V(1, a0)",-921363.807008,-921363.807008,Corsair Dominator Platinum
+Mean total cost,923743.3833346001,923743.3833346001,Corsair Dominator Platinum
+Mean unmet demand (units),382.81,382.81,Corsair Dominator Platinum
+Demand fulfilment (%),49.693146724489125,49.693146724489125,Corsair Dominator Platinum
+Bellman update sweeps,13.0,32 evaluation sweeps + 3 improvement steps,Samsung MZ-V6P2T0BW
+Execution time (s),0.0031,0.0051,Samsung MZ-V6P2T0BW
+"Optimal initial-state value V(1, a0)",-2432729.8899999997,-2432729.8899999997,Samsung MZ-V6P2T0BW
+Mean total cost,2426318.596,2426318.596,Samsung MZ-V6P2T0BW
+Mean unmet demand (units),119.55,119.55,Samsung MZ-V6P2T0BW
+Demand fulfilment (%),45.54771122751082,45.54771122751082,Samsung MZ-V6P2T0BW
+Bellman update sweeps,13.0,32 evaluation sweeps + 4 improvement steps,AMD 100-506061
+Execution time (s),0.0031,0.0053,AMD 100-506061
+"Optimal initial-state value V(1, a0)",-163654.0452,-163654.0452,AMD 100-506061
+Mean total cost,163846.841373,163846.841373,AMD 100-506061
+Mean unmet demand (units),91.935,91.935,AMD 100-506061
+Demand fulfilment (%),36.20409692730452,36.20409692730452,AMD 100-506061

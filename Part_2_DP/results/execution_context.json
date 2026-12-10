@@ -1,0 +1,24 @@
+{
+  "part": "Part 2 - Dynamic Programming",
+  "execution_timestamp": "2026-12-11T00:22:52+05:30",
+  "virtual_machine_id": "m-k2lvft21vr (no Linux machine-id found)",
+  "hostname": "m-k2lvft21vr",
+  "team_number": 137,
+  "random_seed": 137,
+  "python_version": "3.12.11",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "numpy_version": "2.5.5",
+  "configuration": {
+    "dataset": "inventory_dataset.csv",
+    "products n = (G mod 3) + 2": 4,
+    "nominal delta": 10,
+    "theta": 0.001,
+    "gamma": 1.0,
+    "horizon (months)": 12,
+    "demand scenarios": "0.8d (0.2), d (0.6), 1.2d (0.2)",
+    "holding cost": "0.05 c_i",
+    "shortage penalty": "2.0 c_i",
+    "simulated trajectories per product": 1000,
+    "simulation seeds": "137 * 100 + product index"
+  }
+}

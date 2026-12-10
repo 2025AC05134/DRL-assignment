@@ -1,0 +1,12 @@
+# Environments / caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Raw datasets: the fraud CSV contains PII (names, card numbers, jobs) and both are
+# BITS-restricted. Never commit them.
+data/*.csv

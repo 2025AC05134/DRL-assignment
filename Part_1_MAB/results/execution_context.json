@@ -1,0 +1,49 @@
+{
+  "part": "Part 1 - Multi-Armed Bandit",
+  "execution_timestamp": "2026-12-11T00:22:18+05:30",
+  "virtual_machine_id": "m-k2lvft21vr (no Linux machine-id found)",
+  "hostname": "m-k2lvft21vr",
+  "team_number": 137,
+  "random_seed": 137,
+  "python_version": "3.12.11",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "numpy_version": "2.5.5",
+  "configuration": {
+    "dataset": "fraud_dataset.csv",
+    "amount clusters L = (G mod 3) + 3": 5,
+    "discretisation": "quantile (pandas.qcut)",
+    "rounds per run (incl. initial sweep)": 50000,
+    "independent runs per configuration": 5,
+    "configurations": [
+      "Random",
+      "Greedy",
+      "Epsilon-Greedy (eps=0.01)",
+      "Epsilon-Greedy (eps=0.05)",
+      "Epsilon-Greedy (eps=0.1)",
+      "UCB (c=2)",
+      "UCB (c=1)"
+    ],
+    "run seeds (env, policy)": [
+      [
+        137000,
+        137500
+      ],
+      [
+        137001,
+        137501
+      ],
+      [
+        137002,
+        137502
+      ],
+      [
+        137003,
+        137503
+      ],
+      [
+        137004,
+        137504
+      ]
+    ]
+  }
+}

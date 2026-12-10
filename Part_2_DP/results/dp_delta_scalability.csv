@@ -1,0 +1,5 @@
+product,delta,capacity_C,max_order_Xmax,inventory_levels,order_choices,non_terminal_states,state_action_evaluations_per_sweep,VI_sweeps,VI_runtime_s,"V(1, a0)"
+Corsair Dominator Platinum,10,870,40,88,5,1056,5280,13,0.005590707994997501,-921363.807008
+Corsair Dominator Platinum,5,870,45,175,10,2100,21000,13,0.008904458954930305,-897827.0464696
+Corsair Dominator Platinum,2,870,48,436,25,5232,130800,13,0.03115429199533537,-892601.1927651201
+Corsair Dominator Platinum,1,870,48,871,49,10452,512148,13,0.09393170801922679,-890858.0367651202

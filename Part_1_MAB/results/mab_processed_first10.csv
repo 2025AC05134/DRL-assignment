@@ -1,0 +1,11 @@
+transaction_amount,amount_cluster,merchant_category,fraud_label,arm_index
+2.86,0,personal_care,0,10
+29.84,1,personal_care,0,24
+41.28,2,health_fitness,0,33
+60.05,2,misc_pos,0,37
+3.19,0,travel,0,13
+19.55,1,kids_pets,0,21
+133.93,4,health_fitness,0,61
+10.37,1,personal_care,0,24
+4.37,0,shopping_pos,0,12
+66.54,3,food_dining,0,43

@@ -1,0 +1,5 @@
+product,delta,capacity_C,max_order_Xmax,initial_inventory,raw_max_monthly_demand,raw_avg_monthly_demand,inventory_levels,shortage_multiplier
+EVGA 11G-P4-6696-KR,3,90,3,3,46.0,3.833,31,2.0
+Corsair Dominator Platinum,10,870,40,30,435.0,63.083,88,2.0
+Samsung MZ-V6P2T0BW,10,270,10,10,137.0,18.25,28,2.0
+AMD 100-506061,9,207,9,9,104.0,11.75,24,2.0
